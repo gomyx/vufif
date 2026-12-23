@@ -104,3 +104,10 @@ Flags only, no config file. Strict by default, with flags to loosen. Findings go
 ## History
 
 - v0.1.0: initial tagged release.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/vufif/main/docs/nemol.md
+- https://raw.githubusercontent.com/gomyx/vufif/main/docs/viman.md
+- https://raw.githubusercontent.com/fehoz/cojoz/main/docs/bapif.md
+- https://raw.githubusercontent.com/fehoz/pahow/main/docs/berav.md
